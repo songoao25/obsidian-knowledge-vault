@@ -1,14 +1,18 @@
 # Obsidian Knowledge Vault
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/issues)
+
+[English](README.md) | **简体中文**
 
 [**English**](README.md) | **中文**
 
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/test.yml?branch=main)](https://github.com/songoao25/obsidian-knowledge-vault/actions)
 [![CodeQL](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/codeql.yml?label=CodeQL)](https://github.com/songoao25/obsidian-knowledge-vault/security/code-scanning)
-[![License](https://img.shields.io/github/license/songoao25/obsidian-knowledge-vault)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/commits/main)
 
 为一个**全新的 Obsidian 知识库**建立安全、可自动化整理的起点。选择通用模板或法律模板，选择整理时间，接入你信任的 AI 服务，再把待整理材料放入同一个收件箱即可。
 

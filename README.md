@@ -1,14 +1,18 @@
 # Obsidian Knowledge Vault
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/issues)
+
+**English** | [简体中文](README.zh-CN.md)
 
 **English** | [**中文**](README.zh-CN.md)
 
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/test.yml?branch=main)](https://github.com/songoao25/obsidian-knowledge-vault/actions)
 [![CodeQL](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/codeql.yml?label=CodeQL)](https://github.com/songoao25/obsidian-knowledge-vault/security/code-scanning)
-[![License](https://img.shields.io/github/license/songoao25/obsidian-knowledge-vault)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/commits/main)
 
 Create a safe, automated starting point for a **new Obsidian vault**. Choose a
 General or Legal template, choose when organization runs, connect an AI provider
