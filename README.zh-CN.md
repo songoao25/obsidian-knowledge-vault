@@ -1,5 +1,7 @@
 # Obsidian Knowledge Vault
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [**English**](README.md) | **中文**
 
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
@@ -67,5 +69,7 @@ API 密钥只会通过本机隐藏输入请求，并保存在用户自己的本�
 [v1.2.1 发布页](https://github.com/songoao25/obsidian-knowledge-vault/releases/tag/v1.2.1)提供 macOS、Windows 安装包及 SHA-256 校验清单。
 
 ## 许可证
+
+本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
 
 [MIT](LICENSE) © 2026 songoao25
