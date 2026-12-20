@@ -1,5 +1,7 @@
 # Obsidian Knowledge Vault
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [**中文**](README.zh-CN.md)
 
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
@@ -85,5 +87,7 @@ The [v1.2.1 Release](https://github.com/songoao25/obsidian-knowledge-vault/relea
 contains macOS and Windows packages plus a SHA-256 checksum file.
 
 ## License
+
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
 [MIT](LICENSE) © 2026 songoao25
