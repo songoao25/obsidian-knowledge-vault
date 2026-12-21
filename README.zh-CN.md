@@ -8,8 +8,6 @@
 
 [English](README.md) | **简体中文**
 
-[**English**](README.md) | **中文**
-
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/test.yml?branch=main)](https://github.com/songoao25/obsidian-knowledge-vault/actions)
 [![CodeQL](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/codeql.yml?label=CodeQL)](https://github.com/songoao25/obsidian-knowledge-vault/security/code-scanning)
@@ -76,4 +74,4 @@ API 密钥只会通过本机隐藏输入请求，并保存在用户自己的本�
 
 本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
 
-[MIT](LICENSE) © 2026 songoao25
+[MITNC-1.0](LICENSE) © 2026 songoao25

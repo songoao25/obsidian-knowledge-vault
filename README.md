@@ -8,8 +8,6 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-**English** | [**中文**](README.zh-CN.md)
-
 [![Release](https://img.shields.io/github/v/release/songoao25/obsidian-knowledge-vault)](https://github.com/songoao25/obsidian-knowledge-vault/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/test.yml?branch=main)](https://github.com/songoao25/obsidian-knowledge-vault/actions)
 [![CodeQL](https://img.shields.io/github/actions/workflow/status/songoao25/obsidian-knowledge-vault/codeql.yml?label=CodeQL)](https://github.com/songoao25/obsidian-knowledge-vault/security/code-scanning)
@@ -94,4 +92,4 @@ contains macOS and Windows packages plus a SHA-256 checksum file.
 
 This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
-[MIT](LICENSE) © 2026 songoao25
+[MITNC-1.0](LICENSE) © 2026 songoao25
